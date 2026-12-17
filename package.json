@@ -1,0 +1,44 @@
+{
+  "name": "alkomarket",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server/index.ts --dev",
+    "build": "tsc --noEmit && vite build",
+    "start": "tsx server/index.ts",
+    "seed": "tsx server/seed.ts",
+    "test": "jest --runInBand",
+    "coverage": "jest --runInBand --coverage",
+    "test:e2e": "npm run build && playwright test",
+    "test:load": "node --import tsx scripts/load-test.mjs",
+    "test:lighthouse": "node --import tsx scripts/lighthouse.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "connect-mongo": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "helmet": "^9.0.0",
+    "mongoose": "^9.13.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsx": "^4.19.2",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0",
+    "@types/express": "^5.0.0",
+    "@types/express-session": "^1.18.1",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "chrome-launcher": "^1.2.3",
+    "jest": "^30.5.2",
+    "lighthouse": "^13.9.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0"
+  }
+}
